@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1920, initial-scale=1" />
+<title>Water Waste Management System — REVA Science Project</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="viewport">
+  <div class="stage" id="stage">
+
+    <!-- Progress Bar -->
+    <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+
+    <!-- Top Bar -->
+    <div class="topbar">
+      <div class="section-pill" id="sectionPill">REVA Science Projects</div>
+      <div class="topbar-controls">
+        <button class="ctrl-btn" id="overviewBtn" aria-pressed="false">Overview (O)</button>
+        <button class="ctrl-btn" id="fullscreenBtn" aria-pressed="false">Fullscreen (F)</button>
+        <div class="slide-counter" id="slideCounter">1 / 13</div>
+      </div>
+    </div>
+
+    <!-- Navigation -->
+    <button class="nav-btn nav-prev" id="prevBtn" disabled>← Prev</button>
+    <button class="nav-btn nav-next" id="nextBtn">Next →</button>
+
+    <!-- Overview Modal -->
+    <div class="overview-modal" id="overviewModal" aria-hidden="true">
+      <div class="overview-header">
+        <h2 style="font-size:36px;">All Slides Overview</h2>
+        <button class="ctrl-btn" id="closeOverviewBtn">Close (Esc)</button>
+      </div>
+      <div class="overview-grid" id="overviewGrid"></div>
+    </div>
+
+    <!-- ===================== SLIDES ===================== -->
+    <div class="slides">
+
+      <!-- SLIDE 1: HERO -->
+      <section class="slide slide-hero active" data-section="Title" data-title="Water Waste Management System">
+        <div class="hero-badge reveal reveal-1">🌊 REVA Science Project • NSS Kathmandu</div>
+        <h1 class="hero-title reveal reveal-2">Water Waste<br>Management System</h1>
+        <p class="hero-subtitle reveal reveal-3">An automated smart tank that stops water overflow, saves every litre, and alerts users before wastage happens.</p>
+        <div class="hero-meta reveal reveal-4">
+          <div class="meta-chip">⏱ 10-Minute Presentation</div>
+          <div class="meta-chip">🎯 Grades 11–12</div>
+          <div class="meta-chip">💧 Low-Cost • Real Impact</div>
+        </div>
+      </section>
+
+      <!-- SLIDE 2: OVERVIEW -->
+      <section class="slide" data-section="Overview" data-title="What We Will Cover">
+        <div class="slide-header">
+          <h1 class="slide-title">What We Will Cover <span class="accent-teal">Today</span></h1>
+          <p class="slide-subtitle">Four clear milestones — from the real-world problem to the science behind our build.</p>
+        </div>
+        <div class="grid-4">
+          <div class="card card-teal">
+            <div class="icon-badge">1</div>
+            <h3>Introduction</h3>
+            <p>The problem, the niche, and our device with all its parts.</p>
+          </div>
+          <div class="card card-blue">
+            <div class="icon-badge blue">2</div>
+            <h3>Device Info</h3>
+            <p>Circuit diagram, specifications table, and working flow.</p>
+          </div>
+          <div class="card card-amber">
+            <div class="icon-badge amber">3</div>
+            <h3>Main Tech</h3>
+            <p>The core physics — how ultrasonic sensing actually works.</p>
+          </div>
+          <div class="card card-emerald">
+            <div class="icon-badge emerald">4</div>
+            <h3>Future Upgrades</h3>
+            <p>Solar power backup for uninterrupted operation.</p>
+          </div>
+        </div>
+        <div class="time-bar-wrap">
+          <div class="time-bar">
+            <div class="time-seg seg-1">Intro · 2 min</div>
+            <div class="time-seg seg-2">Device Info · 4 min</div>
+            <div class="time-seg seg-3">Main Tech · 2 min</div>
+            <div class="time-seg seg-4">Future · 2 min</div>
+          </div>
+          <div class="time-legend">
+            <span>20%</span><span>40%</span><span>20%</span><span>20%</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 3: THE PROBLEM -->
+      <section class="slide" data-section="1. Introduction" data-title="The Problem">
+        <div class="slide-header">
+          <h1 class="slide-title">The <span class="accent-rose">Problem</span> We Are Solving</h1>
+          <p class="slide-subtitle">Every day, thousands of litres of clean water are wasted from overflowing rooftop tanks.</p>
+        </div>
+        <div class="cols-wide-left">
+          <div class="card card-rose">
+            <h3>What Goes Wrong?</h3>
+            <ul class="clean-list">
+              <li>Homeowners forget to <strong>switch off the pump</strong> once the tank is full.</li>
+              <li>Overflowing tanks waste <strong>clean municipal water</strong> down the drain.</li>
+              <li>Motor burns out from running dry or overworking.</li>
+              <li>Flooding damages ceilings, walls, and electrical wiring.</li>
+              <li>In Nepal's water-scarce cities, every litre counts.</li>
+            </ul>
+          </div>
+          <div class="card card-amber">
+            <h3>The Real Cost</h3>
+            <ul class="clean-list">
+              <li><strong>50–200 litres</strong> wasted per overflow incident.</li>
+              <li><strong>Rs. 5,000–15,000</strong> yearly loss per household.</li>
+              <li>Motor replacements cost <strong>Rs. 3,000+</strong>.</li>
+              <li>Water shortage hits <strong>urban Nepal</strong> hardest in summer.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 4: THE NICHE -->
+      <section class="slide" data-section="1. Introduction" data-title="The Niche">
+        <div class="slide-header">
+          <h1 class="slide-title">Who <span class="accent-teal">Exactly</span> Suffers From This?</h1>
+          <p class="slide-subtitle">Not "everyone" — we designed this for a specific, real group of users.</p>
+        </div>
+        <div class="grid-3">
+          <div class="card card-teal">
+            <div class="icon-badge">🏠</div>
+            <h3>Urban Households</h3>
+            <p>Families in Kathmandu, Lalitpur, Pokhara with rooftop tanks who rely on irregular municipal supply.</p>
+          </div>
+          <div class="card card-blue">
+            <div class="icon-badge blue">🏢</div>
+            <h3>Apartment Buildings</h3>
+            <p>Multi-flat buildings where one overflowing tank floods several floors below.</p>
+          </div>
+          <div class="card card-amber">
+            <div class="icon-badge amber">🌾</div>
+            <h3>Small Farms & Schools</h3>
+            <p>Rural schools and farms storing rainwater or tanker water in large ground tanks.</p>
+          </div>
+        </div>
+        <div class="tip-box">
+          <strong>Our primary niche:</strong> Middle-class households in Kathmandu Valley with 500–2000 litre rooftop tanks, where water is filled by a manual pump switch.
+        </div>
+      </section>
+
+      <!-- SLIDE 5: OUR DEVICE & PARTS -->
+      <section class="slide" data-section="1. Introduction" data-title="Our Device & Parts">
+        <div class="slide-header">
+          <h1 class="slide-title">Introducing Our <span class="accent-amber">Device</span></h1>
+          <p class="slide-subtitle">A low-cost, automatic water-level controller that fills tanks safely and alerts users before overflow.</p>
+        </div>
+        <div class="grid-5">
+          <div class="card card-teal">
+            <div class="icon-badge">📡</div>
+            <h3>Ultrasonic Sensor</h3>
+            <p>HC-SR04 — measures water distance from the top of the tank.</p>
+          </div>
+          <div class="card card-blue">
+            <div class="icon-badge blue">💧</div>
+            <h3>Water Pump</h3>
+            <p>12V DC submersible pump — fills the tank when level is low.</p>
+          </div>
+          <div class="card card-amber">
+            <div class="icon-badge amber">🖥</div>
+            <h3>LCD I2C Display</h3>
+            <p>16×2 screen — shows live water level % and warnings.</p>
+          </div>
+          <div class="card card-rose">
+            <div class="icon-badge rose">🔴</div>
+            <h3>LEDs</h3>
+            <p>Visual alarms — red LED blinks during overflow, green LED shows normal operation.</p>
+          </div>
+          <div class="card card-emerald">
+            <div class="icon-badge emerald">⚡</div>
+            <h3>Relay Module</h3>
+            <p>5V relay — switches the pump ON/OFF safely from Arduino.</p>
+          </div>
+        </div>
+        <div class="tip-box">
+          <strong>Controller:</strong> Arduino Uno reads the sensor, drives the pump via relay, and updates the LCD + LED outputs in real time.
+        </div>
+      </section>
+
+      <!-- SLIDE 6: CIRCUIT DIAGRAM -->
+      <section class="slide" data-section="2. Device Info" data-title="Circuit Diagram">
+        <div class="slide-header">
+          <h1 class="slide-title">Circuit <span class="accent-teal">Wiring</span> Diagram</h1>
+          <p class="slide-subtitle">Every pin labelled — judges can follow the signal path at a glance.</p>
+        </div>
+        <div class="diagram-box">
+          <svg viewBox="0 0 1200 520" xmlns="http://www.w3.org/2000/svg" style="max-height:500px;">
+            <!-- Arduino (center) -->
+            <rect x="500" y="180" width="200" height="160" rx="12" fill="#1e3a5f" stroke="#2dd4bf" stroke-width="2"/>
+            <text x="600" y="215" text-anchor="middle" fill="#2dd4bf" font-family="Poppins" font-size="20" font-weight="700">ARDUINO UNO</text>
+            <text x="600" y="245" text-anchor="middle" fill="#cbd5e1" font-family="Inter" font-size="14">Controller</text>
+            <!-- Arduino pins left -->
+            <circle cx="500" cy="275" r="5" fill="#38bdf8"/><text x="480" y="280" text-anchor="end" fill="#38bdf8" font-size="13">A4 (SDA)</text>
+            <circle cx="500" cy="300" r="5" fill="#38bdf8"/><text x="480" y="305" text-anchor="end" fill="#38bdf8" font-size="13">A5 (SCL)</text>
+            <!-- Arduino pins right -->
+            <circle cx="700" cy="260" r="5" fill="#fb7185"/><text x="720" y="265" fill="#fb7185" font-size="13">D4 (LED Green)</text>
+            <circle cx="700" cy="280" r="5" fill="#fb7185"/><text x="720" y="285" fill="#fb7185" font-size="13">D5 (LED Red)</text>
+            <circle cx="700" cy="300" r="5" fill="#fb7185"/><text x="720" y="305" fill="#fb7185" font-size="13">D7 (Relay)</text>
+            <circle cx="700" cy="320" r="5" fill="#fbbf24"/><text x="720" y="325" fill="#fbbf24" font-size="13">D9 (Trig)</text>
+            <circle cx="700" cy="340" r="5" fill="#fbbf24"/><text x="720" y="345" fill="#fbbf24" font-size="13">D10 (Echo)</text>
+            <!-- Ultrasonic Sensor (left) -->
+            <rect x="120" y="240" width="180" height="100" rx="10" fill="#162240" stroke="#2dd4bf" stroke-width="2"/>
+            <text x="210" y="275" text-anchor="middle" fill="#2dd4bf" font-family="Poppins" font-size="18" font-weight="700">HC-SR04</text>
+            <text x="210" y="300" text-anchor="middle" fill="#cbd5e1" font-size="13">Ultrasonic Sensor</text>
+            <text x="210" y="320" text-anchor="middle" fill="#94a3b8" font-size="11">VCC • Trig • Echo • GND</text>
+            <line x1="300" y1="275" x2="500" y2="275" stroke="#fbbf24" stroke-width="2" stroke-dasharray="4"/>
+            <line x1="300" y1="300" x2="500" y2="300" stroke="#fbbf24" stroke-width="2"/>
+            <text x="400" y="268" text-anchor="middle" fill="#fbbf24" font-size="11">Trig (D9)</text>
+            <text x="400" y="315" text-anchor="middle" fill="#fbbf24" font-size="11">Echo (D10)</text>
+            <!-- LCD I2C (top) -->
+            <rect x="520" y="40" width="160" height="90" rx="10" fill="#162240" stroke="#38bdf8" stroke-width="2"/>
+            <text x="600" y="75" text-anchor="middle" fill="#38bdf8" font-family="Poppins" font-size="18" font-weight="700">LCD 16x2</text>
+            <text x="600" y="95" text-anchor="middle" fill="#cbd5e1" font-size="13">I2C Display</text>
+            <text x="600" y="115" text-anchor="middle" fill="#94a3b8" font-size="11">VCC • GND • SDA • SCL</text>
+            <line x1="560" y1="130" x2="560" y2="180" stroke="#38bdf8" stroke-width="2"/>
+            <line x1="640" y1="130" x2="640" y2="180" stroke="#38bdf8" stroke-width="2" stroke-dasharray="4"/>
+            <text x="550" y="160" text-anchor="end" fill="#38bdf8" font-size="11">SDA (A4)</text>
+            <text x="650" y="160" fill="#38bdf8" font-size="11">SCL (A5)</text>
+            <!-- Relay + Pump (right) -->
+            <rect x="880" y="240" width="120" height="70" rx="10" fill="#162240" stroke="#fb7185" stroke-width="2"/>
+            <text x="940" y="270" text-anchor="middle" fill="#fb7185" font-family="Poppins" font-size="16" font-weight="700">RELAY</text>
+            <text x="940" y="290" text-anchor="middle" fill="#cbd5e1" font-size="12">5V Module</text>
+            <line x1="700" y1="300" x2="880" y2="275" stroke="#fb7185" stroke-width="2"/>
+            <text x="790" y="285" text-anchor="middle" fill="#fb7185" font-size="11">D7</text>
+            <rect x="1020" y="240" width="140" height="70" rx="10" fill="#162240" stroke="#34d399" stroke-width="2"/>
+            <text x="1090" y="270" text-anchor="middle" fill="#34d399" font-family="Poppins" font-size="16" font-weight="700">PUMP</text>
+            <text x="1090" y="290" text-anchor="middle" fill="#cbd5e1" font-size="12">12V DC</text>
+            <line x1="1000" y1="275" x2="1020" y2="275" stroke="#34d399" stroke-width="2"/>
+            <!-- LEDs (bottom right) -->
+            <circle cx="900" cy="420" r="30" fill="#34d399" stroke="#34d399" stroke-width="2"/>
+            <text x="900" y="418" text-anchor="middle" fill="#07101f" font-size="13" font-weight="700">GREEN</text>
+            <text x="900" y="432" text-anchor="middle" fill="#07101f" font-size="10" font-weight="700">LED</text>
+            <line x1="780" y1="260" x2="870" y2="410" stroke="#34d399" stroke-width="2"/>
+            <text x="830" y="340" text-anchor="middle" fill="#34d399" font-size="11">D4</text>
+            <circle cx="1040" cy="420" r="30" fill="#fb7185" stroke="#fb7185" stroke-width="2"/>
+            <text x="1040" y="418" text-anchor="middle" fill="#07101f" font-size="13" font-weight="700">RED</text>
+            <text x="1040" y="432" text-anchor="middle" fill="#07101f" font-size="10" font-weight="700">LED</text>
+            <line x1="780" y1="280" x2="1010" y2="410" stroke="#fb7185" stroke-width="2"/>
+            <text x="900" y="360" text-anchor="middle" fill="#fb7185" font-size="11">D5</text>
+            <!-- Power -->
+            <rect x="40" y="40" width="140" height="70" rx="10" fill="#162240" stroke="#fbbf24" stroke-width="2"/>
+            <text x="110" y="70" text-anchor="middle" fill="#fbbf24" font-family="Poppins" font-size="16" font-weight="700">POWER</text>
+            <text x="110" y="90" text-anchor="middle" fill="#cbd5e1" font-size="12">5V USB / 12V</text>
+            <line x1="180" y1="75" x2="500" y2="200" stroke="#fbbf24" stroke-width="2" stroke-dasharray="4"/>
+          </svg>
+          <div class="diagram-caption">Complete Circuit — every wire labelled with its function and pin number.</div>
+        </div>
+      </section>
+
+      <!-- SLIDE 7: SPECIFICATIONS TABLE -->
+      <section class="slide" data-section="2. Device Info" data-title="Specifications">
+        <div class="slide-header">
+          <h1 class="slide-title">Hardware <span class="accent-blue">Specifications</span></h1>
+          <p class="slide-subtitle">Every part, its rating, and the job it does in our system.</p>
+        </div>
+        <table class="spec-table">
+          <thead>
+            <tr>
+              <th>Part</th>
+              <th>Specification</th>
+              <th>Arduino Pin</th>
+              <th>Purpose in Our System</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Arduino Uno</strong></td>
+              <td>5V · 16 MHz</td>
+              <td>—</td>
+              <td>Reads sensor, runs logic, drives outputs</td>
+            </tr>
+            <tr>
+              <td><strong>HC-SR04 Ultrasonic</strong></td>
+              <td>5V · 2 cm – 400 cm range</td>
+              <td>D9 (Trig), D10 (Echo)</td>
+              <td>Measures distance from tank lid to water surface</td>
+            </tr>
+            <tr>
+              <td><strong>12V DC Pump</strong></td>
+              <td>Submersible · 5 L/min</td>
+              <td>D7 (via Relay)</td>
+              <td>Fills the tank when water level is low</td>
+            </tr>
+            <tr>
+              <td><strong>5V Relay Module</strong></td>
+              <td>10A </td>
+              <td>D7</td>
+              <td>Switches the pump ON/OFF safely</td>
+            </tr>
+            <tr>
+              <td><strong>LCD 16×2 I2C</strong></td>
+              <td>5V · PCF8574 backpack</td>
+              <td>A4 (SDA), A5 (SCL)</td>
+              <td>Shows live water level % and warnings</td>
+            </tr>
+            <tr>
+              <td><strong>Green LED + 220Ω</strong></td>
+              <td>5V · 20 mA</td>
+              <td>D4</td>
+              <td>Visual indicator — normal operation</td>
+            </tr>
+            <tr>
+              <td><strong>Red LED + 220Ω</strong></td>
+              <td>5V · 20 mA</td>
+              <td>D5</td>
+              <td>Visual alarm — blinks during overflow/fault</td>
+            </tr>
+            <tr>
+              <td><strong>Power Supply</strong></td>
+              <td>5V USB + 12V adapter</td>
+              <td>—</td>
+              <td>Runs Arduino (5V) and pump (12V) safely</td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="tip-box">
+          💰 <strong>Total Build Cost:</strong> approximately <strong>Rs. 1,800 – 2,200</strong> — affordable for every household in our niche.
+        </div>
+      </section>
+
+      <!-- SLIDE 8: FLOW DIAGRAM -->
+      <section class="slide" data-section="2. Device Info" data-title="Working Flow">
+        <div class="slide-header">
+          <h1 class="slide-title">How It <span class="accent-emerald">Works</span> — Step by Step</h1>
+          <p class="slide-subtitle">A clear flowchart showing how data moves through our system.</p>
+        </div>
+        <div class="cols-wide-left">
+          <div class="diagram-box" style="min-height:420px;">
+            <svg viewBox="0 0 600 500" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;max-height:400px;">
+              <!-- START -->
+              <rect x="230" y="10" width="140" height="45" rx="22" fill="#2dd4bf"/>
+              <text x="300" y="38" text-anchor="middle" fill="#07101f" font-weight="700" font-size="18">START</text>
+              <line x1="300" y1="55" x2="300" y2="85" stroke="#cbd5e1" stroke-width="2" marker-end="url(#arr)"/>
+              
+              <!-- Read Sensor -->
+              <rect x="180" y="85" width="240" height="50" rx="10" fill="#162240" stroke="#2dd4bf" stroke-width="2"/>
+              <text x="300" y="115" text-anchor="middle" fill="#f8fafc" font-size="16">Read Ultrasonic Sensor</text>
+              <line x1="300" y1="135" x2="300" y2="165" stroke="#cbd5e1" stroke-width="2" marker-end="url(#arr)"/>
+              
+              <!-- Decision Diamond -->
+              <polygon points="300,165 420,215 300,265 180,215" fill="#162240" stroke="#fbbf24" stroke-width="2"/>
+              <text x="300" y="210" text-anchor="middle" fill="#fbbf24" font-size="15" font-weight="600">Distance &lt; 20cm?</text>
+              <text x="300" y="228" text-anchor="middle" fill="#fbbf24" font-size="13">(Tank Full?)</text>
+              
+              <!-- YES path (left) -->
+              <line x1="180" y1="215" x2="80" y2="215" stroke="#cbd5e1" stroke-width="2" marker-end="url(#arr)"/>
+              <text x="130" y="205" text-anchor="middle" fill="#fb7185" font-size="14" font-weight="700">YES</text>
+              
+              <!-- Turn OFF Pump -->
+              <rect x="0" y="190" width="160" height="50" rx="10" fill="#162240" stroke="#fb7185" stroke-width="2"/>
+              <text x="80" y="215" text-anchor="middle" fill="#f8fafc" font-size="15">Turn OFF Pump</text>
+              <text x="80" y="232" text-anchor="middle" fill="#fb7185" font-size="12">(Relay OFF, D7)</text>
+              <line x1="80" y1="240" x2="80" y2="270" stroke="#cbd5e1" stroke-width="2" marker-end="url(#arr)"/>
+              
+              <!-- Activate Alarms -->
+              <rect x="0" y="270" width="160" height="50" rx="10" fill="#162240" stroke="#fb7185" stroke-width="2"/>
+              <text x="80" y="295" text-anchor="middle" fill="#f8fafc" font-size="15">Activate Alarms</text>
+              <text x="80" y="312" text-anchor="middle" fill="#fb7185" font-size="12">(Red LED D5, Buzzer)</text>
+              <line x1="80" y1="320" x2="80" y2="350" stroke="#cbd5e1" stroke-width="2" marker-end="url(#arr)"/>
+              
+              <!-- Display FULL -->
+              <rect x="0" y="350" width="160" height="50" rx="10" fill="#162240" stroke="#38bdf8" stroke-width="2"/>
+              <text x="80" y="375" text-anchor="middle" fill="#f8fafc" font-size="15">Display "FULL"</text>
+              <text x="80" y="392" text-anchor="middle" fill="#38bdf8" font-size="12">(LCD I2C)</text>
+              <line x1="80" y1="400" x2="80" y2="430" stroke="#cbd5e1" stroke-width="2" marker-end="url(#arr)"/>
+              
+              <!-- Wait 5 sec -->
+              <rect x="0" y="430" width="160" height="40" rx="10" fill="#162240" stroke="#94a3b8" stroke-width="2"/>
+              <text x="80" y="455" text-anchor="middle" fill="#f8fafc" font-size="14">Wait 5 seconds</text>
+              
+              <!-- Loop back -->
+              <path d="M 80 470 L 80 485 L 300 485 L 300 135" stroke="#cbd5e1" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+              
+              <!-- NO path (right) -->
+              <line x1="420" y1="215" x2="520" y2="215" stroke="#cbd5e1" stroke-width="2" marker-end="url(#arr)"/>
+              <text x="470" y="205" text-anchor="middle" fill="#34d399" font-size="14" font-weight="700">NO</text>
+              
+              <!-- Turn ON Pump -->
+              <rect x="440" y="190" width="160" height="50" rx="10" fill="#162240" stroke="#34d399" stroke-width="2"/>
+              <text x="520" y="215" text-anchor="middle" fill="#f8fafc" font-size="15">Turn ON Pump</text>
+              <text x="520" y="232" text-anchor="middle" fill="#34d399" font-size="12">(Relay ON, D7)</text>
+              <line x1="520" y1="240" x2="520" y2="270" stroke="#cbd5e1" stroke-width="2" marker-end="url(#arr)"/>
+              
+              <!-- Display Level -->
+              <rect x="440" y="270" width="160" height="50" rx="10" fill="#162240" stroke="#38bdf8" stroke-width="2"/>
+              <text x="520" y="295" text-anchor="middle" fill="#f8fafc" font-size="15">Display Level %</text>
+              <text x="520" y="312" text-anchor="middle" fill="#38bdf8" font-size="12">(LCD I2C)</text>
+              <line x1="520" y1="320" x2="520" y2="350" stroke="#cbd5e1" stroke-width="2" marker-end="url(#arr)"/>
+              
+              <!-- Green LED ON -->
+              <rect x="440" y="350" width="160" height="50" rx="10" fill="#162240" stroke="#34d399" stroke-width="2"/>
+              <text x="520" y="375" text-anchor="middle" fill="#f8fafc" font-size="15">Green LED ON</text>
+              <text x="520" y="392" text-anchor="middle" fill="#34d399" font-size="12">(D4)</text>
+              <line x1="520" y1="400" x2="520" y2="430" stroke="#cbd5e1" stroke-width="2" marker-end="url(#arr)"/>
+              
+              <!-- Wait 2 sec -->
+              <rect x="440" y="430" width="160" height="40" rx="10" fill="#162240" stroke="#94a3b8" stroke-width="2"/>
+              <text x="520" y="455" text-anchor="middle" fill="#f8fafc" font-size="14">Wait 2 seconds</text>
+              
+              <!-- Loop back -->
+              <path d="M 520 470 L 520 485 L 300 485 L 300 135" stroke="#cbd5e1" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+              
+              <defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#cbd5e1"/></marker></defs>
+            </svg>
+          </div>
+          <div class="card card-teal">
+            <h3>The 4-Step Loop</h3>
+            <ol class="step-list">
+              <li><strong>READ</strong> — Ultrasonic sensor (D9, D10) sends a pulse and measures echo time.</li>
+              <li><strong>PROCESS</strong> — Arduino converts time into distance (cm).</li>
+              <li><strong>DECIDE</strong> — If distance &lt; 20cm → tank is full.</li>
+              <li><strong>OUTPUT</strong> — Switch relay (D7), update LCD (A4, A5), control LEDs (D4, D5).</li>
+            </ol>
+            <div class="tip-box" style="margin-top:14px;">
+              Loop repeats every <strong>2–5 seconds</strong> — always watching, always safe.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 9: STEP-BY-STEP WORKING -->
+      <section class="slide" data-section="2. Device Info" data-title="Working Explanation">
+        <div class="slide-header">
+          <h1 class="slide-title">Working <span class="accent-amber">Explanation</span></h1>
+          <p class="slide-subtitle">What happens inside the system, second by second.</p>
+        </div>
+        <div class="grid-2">
+          <div class="card card-teal">
+            <h3>🟢 Normal Mode — Tank Filling</h3>
+            <ul class="clean-list">
+              <li>Ultrasonic sensor reads distance: <strong>say, 80 cm</strong> (tank mostly empty).</li>
+              <li>Arduino sees 80 cm &gt; threshold (20 cm) → tank not full.</li>
+              <li>Arduino turns <strong>relay ON (D7)</strong> → pump starts filling.</li>
+              <li>LCD shows: <em>"Level: 40% — Filling"</em></li>
+              <li>Green LED (D4) stays <strong>ON</strong>, Red LED (D5) stays <strong>OFF</strong>.</li>
+            </ul>
+          </div>
+          <div class="card card-rose">
+            <h3>🔴 Alarm Mode — Tank Full</h3>
+            <ul class="clean-list">
+              <li>Sensor reads distance: <strong>15 cm</strong> (water near the top).</li>
+              <li>Arduino sees 15 cm &lt; threshold → tank is full.</li>
+              <li>Arduino turns <strong>relay OFF (D7)</strong> → pump stops immediately.</li>
+              <li>LCD shows: <em>"TANK FULL — Pump OFF"</em></li>
+              <li>Red LED (D5) blinks for <strong>5 seconds</strong>, Green LED (D4) turns <strong>OFF</strong>.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="warn-box">
+          ⚠️ <strong>Safety feature:</strong> If the sensor reads an impossible value (e.g. &gt; 400 cm), the system assumes a fault — shuts down pump and triggers alarm.
+        </div>
+      </section>
+
+      <!-- SLIDE 10: MAIN TECH — ULTRASONIC PRINCIPLE -->
+      <section class="slide" data-section="3. Main Tech" data-title="The Science — Ultrasonic Sensing">
+        <div class="slide-header">
+          <h1 class="slide-title">The Core <span class="accent-teal">Science</span> Behind It</h1>
+          <p class="slide-subtitle">How does an ultrasonic sensor actually measure water level? It's all about <strong>time-of-flight</strong>.</p>
+        </div>
+        <div class="cols-wide-left">
+          <div class="card card-teal">
+            <h3>🔬 The Physics</h3>
+            <ul class="clean-list">
+              <li>The sensor emits a <strong>40 kHz sound pulse</strong> (above human hearing).</li>
+              <li>The pulse travels through air, hits the water surface, and <strong>bounces back</strong>.</li>
+              <li>The sensor measures the <strong>time (t)</strong> for the echo to return.</li>
+              <li>Distance = <strong>(Speed of Sound × t) ÷ 2</strong></li>
+              <li>Speed of sound in air ≈ <strong>343 m/s</strong> at 20°C.</li>
+            </ul>
+          </div>
+          <div class="card card-amber">
+            <h3>📐 The Formula</h3>
+            <div style="background:#070b14;padding:20px;border-radius:12px;font-family:'JetBrains Mono',monospace;font-size:22px;color:#fbbf24;text-align:center;line-height:1.8;">
+              distance (cm) =<br>
+              (pulseIn(echoPin) × 0.0343) / 2
+            </div>
+            <ul class="clean-list" style="margin-top:16px;">
+              <li><strong>Why ÷ 2?</strong> Sound travels there AND back.</li>
+              <li><strong>Why 0.0343?</strong> 343 m/s = 0.0343 cm/µs.</li>
+              <li>Arduino's <code>pulseIn()</code> gives time in microseconds.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 11: WHY ULTRASONIC -->
+      <section class="slide" data-section="3. Main Tech" data-title="Why We Chose Ultrasonic">
+        <div class="slide-header">
+          <h1 class="slide-title">Why <span class="accent-emerald">Ultrasonic</span> Over Other Sensors?</h1>
+          <p class="slide-subtitle">Every design choice has a reason. Here is why we picked this sensor.</p>
+        </div>
+        <div class="grid-2">
+          <div class="compare-good">
+            <h3 style="color:#34d399;">✅ Why Ultrasonic Wins</h3>
+            <ul class="clean-list">
+              <li><strong>Non-contact:</strong> Never touches water → no corrosion.</li>
+              <li><strong>Cheap:</strong> HC-SR04 costs only ~Rs. 150.</li>
+              <li><strong>Accurate:</strong> ±3 mm precision over 2–400 cm.</li>
+              <li><strong>Easy to code:</strong> Just two digital pins (D9, D10).</li>
+              <li><strong>Safe:</strong> Works with dirty or muddy water.</li>
+            </ul>
+          </div>
+          <div class="compare-bad">
+            <h3 style="color:#fb7185;">❌ Why Not Other Options?</h3>
+            <ul class="clean-list">
+              <li><strong>Float switches:</strong> Mechanical parts get stuck, rust, fail.</li>
+              <li><strong>Resistive probes:</strong> Corrode in water within weeks.</li>
+              <li><strong>Pressure sensors:</strong> Expensive, need calibration.</li>
+              <li><strong>IR sensors:</strong> Fail on water surface (absorbs IR).</li>
+              <li><strong>Capacitive probes:</strong> Drift with temperature changes.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="tip-box">
+          💡 <strong>Bottom line:</strong> Ultrasonic gives us the best balance of <strong>cost, accuracy, durability, and simplicity</strong> for a school-level project.
+        </div>
+      </section>
+
+      <!-- SLIDE 12: FUTURE IMPROVEMENTS -->
+      <section class="slide" data-section="4. Future" data-title="Future Improvements">
+        <div class="slide-header">
+          <h1 class="slide-title">Future <span class="accent-amber">Improvements</span></h1>
+          <p class="slide-subtitle">A practical upgrade to make our system even more reliable and sustainable.</p>
+        </div>
+        <div class="card card-emerald" style="max-width:900px;margin:0 auto;">
+          <div class="icon-badge emerald" style="width:80px;height:80px;font-size:40px;">☀️</div>
+          <h3 style="font-size:36px;">Solar Power Backup</h3>
+          <p style="font-size:28px;line-height:1.5;margin:16px 0;">
+            Add a small <strong>10W solar panel</strong> and <strong>12V battery</strong> (~Rs. 1,500) to keep the system running during load-shedding or power cuts.
+          </p>
+          <ul class="clean-list" style="font-size:26px;">
+            <li><strong>Why it matters:</strong> Nepal faces frequent power outages — our system should work 24/7.</li>
+            <li><strong>How it works:</strong> Solar panel charges battery during the day; battery powers Arduino and sensors at night.</li>
+            <li><strong>Low cost:</strong> Affordable for households in our niche.</li>
+            <li><strong>Easy to build:</strong> Can be added without changing the main circuit logic.</li>
+          </ul>
+          <div class="tip-box" style="margin-top:20px;">
+            🌱 <strong>Impact:</strong> Makes the system fully off-grid capable — perfect for rural areas with unreliable electricity.
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 13: CLOSING -->
+      <section class="slide slide-hero" data-section="Closing" data-title="Thank You">
+        <div class="hero-badge reveal reveal-1">🌊 Water Waste Management System</div>
+        <h1 class="hero-title reveal reveal-2">Thank You.</h1>
+        <p class="hero-subtitle reveal reveal-3">We built it. We understood it. And we are ready to present it with confidence.</p>
+        <div class="hero-meta reveal reveal-4">
+          <div class="meta-chip">❓ Questions Welcome</div>
+          <div class="meta-chip">🔗 GitHub Repo Ready</div>
+          <div class="meta-chip">🎯 NSS Science Exhibition 2026</div>
+        </div>
+        <div class="closing-banner reveal reveal-4" style="margin-top:30px;">
+          Every litre saved is a step towards a smarter Nepal. 💧
+        </div>
+      </section>
+
+    </div>
+    <!-- END SLIDES -->
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
